@@ -1,0 +1,19 @@
+Universitas XYZ adalah perguruan tinggi swasta yang berlokasi di Tangerang, Banten. Universitas ini memiliki beberapa fakultas seperti Fakultas Teknologi Informasi, Fakultas Bisnis, Fakultas Hukum, dan Fakultas Desain.
+
+Program Studi Teknik Informatika berfokus pada pengembangan perangkat lunak, kecerdasan buatan, data science, cloud computing, dan keamanan siber. Mahasiswa akan mempelajari pemrograman, basis data, algoritma, jaringan komputer, dan machine learning.
+
+Program Studi Sistem Informasi berfokus pada integrasi teknologi informasi dengan proses bisnis perusahaan. Mata kuliah yang dipelajari antara lain analisis sistem, manajemen proyek TI, enterprise architecture, dan business intelligence.
+
+Biaya kuliah Program Studi Teknik Informatika sebesar Rp8.500.000 per semester. Biaya tersebut belum termasuk biaya registrasi awal sebesar Rp2.000.000.
+
+Biaya kuliah Program Studi Sistem Informasi sebesar Rp8.000.000 per semester. Biaya registrasi awal sebesar Rp2.000.000.
+
+Universitas XYZ menyediakan beasiswa prestasi akademik bagi mahasiswa dengan IPK minimal 3,50. Beasiswa tersebut memberikan potongan biaya kuliah sebesar 50%.
+
+Perpustakaan universitas beroperasi setiap hari Senin sampai Jumat pukul 08.00 hingga 17.00 WIB.
+
+Kampus menyediakan fasilitas laboratorium komputer, ruang kelas pintar, perpustakaan digital, area diskusi mahasiswa, dan akses internet gratis.
+
+Mahasiswa dapat melakukan pembayaran kuliah melalui transfer bank, virtual account, atau pembayaran langsung ke bagian keuangan.
+
+Universitas XYZ memiliki layanan Intelligent Academic Assistant yang membantu calon mahasiswa dan mahasiswa aktif memperoleh informasi akademik secara cepat menggunakan teknologi Artificial Intelligence dan Retrieval-Augmented Generation (RAG).
